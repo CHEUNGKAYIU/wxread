@@ -37,7 +37,7 @@ jobs:
 workflows:
   wxread:
     jobs:
-      - deploy:
+      - deploy
       
     triggers:
       - schedule:
