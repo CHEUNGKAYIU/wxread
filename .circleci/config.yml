@@ -41,8 +41,8 @@ workflows:
       
     triggers:
       - schedule:
-          cron: "0 22 * * *"   # UTC 22:00，和你原配置启用的一致
+          cron: "0 22 * * *"
           filters:
             branches:
               only:
-                - main        # ⚠️ 改成你仓库实际默认分支（main 或 master）
+                - main
