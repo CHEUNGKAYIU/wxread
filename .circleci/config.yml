@@ -40,7 +40,7 @@ workflows:
       - deploy:
           # 如果你已经在 Organization Settings -> Contexts 创建了 AutoRead，保留这行；
           # 如果直接放项目环境变量，把这行 context 删掉即可。
-          context: AutoRead
+          # context: AutoRead
     triggers:
       - schedule:
           cron: "0 22 * * *"   # UTC 22:00，和你原配置启用的一致
